@@ -1,0 +1,1 @@
+module.exports = { usuarios: [{ id: 1, nombre: "Leidy Muñoz", correo: "leidy@ejemplo.com", rol: "administrador" }, { id: 2, nombre: "Carlos Pérez", correo: "carlos@ejemplo.com", rol: "cliente" }], servicios: [{ id: 1, codigo: "SRV-001", nombre: "Asesoría Contable", precio: 150000 }] };

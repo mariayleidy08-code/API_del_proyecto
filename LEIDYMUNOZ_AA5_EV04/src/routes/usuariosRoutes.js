@@ -1,0 +1,1 @@
+const r = require("express").Router(), c = require("../controllers/usuariosController"), { validarUsuario, validarId } = require("../middlewares/validators"); r.get("/", c.listar); r.get("/:id", validarId, c.obtener); r.post("/", validarUsuario, c.crear); r.put("/:id", validarId, validarUsuario, c.actualizar); r.delete("/:id", validarId, c.eliminar); module.exports = r;
